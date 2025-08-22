@@ -14,3 +14,13 @@ public class MyModCopperDataMapProvider extends CopperBehaviorDataMapProvider {
   }
 }
 ```
+
+public class MyDatagenEntry implements DataGeneratorEntrypoint {
+
+  @Override
+  public void onInitializeDataGenerator(FabricDataGenerator gen) {
+    FabricDataGenerator.Pack pack = gen.createPack();
+
+    pack.addProvider(MyModCopperDataMapProvider::new);version.
+  }
+}
