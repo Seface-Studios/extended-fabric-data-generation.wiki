@@ -15,6 +15,7 @@ public class MyModCopperDataMapProvider extends CopperBehaviorDataMapProvider {
 }
 ```
 
+```java
 public class MyDatagenEntry implements DataGeneratorEntrypoint {
 
   @Override
@@ -24,3 +25,4 @@ public class MyDatagenEntry implements DataGeneratorEntrypoint {
     pack.addProvider(MyModCopperDataMapProvider::new);version.
   }
 }
+```
