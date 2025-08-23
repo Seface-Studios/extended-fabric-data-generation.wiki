@@ -1,11 +1,11 @@
 ```java
 public class ModCompostablesDataMapProvider extends CompostablesDataMapProvider {
-  public ModCompostablesDataMapProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> registryLookup) {
+  public ModCompostablesDataMapProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> lookup) {
     super(output, registryLookup);
   }
 
   @Override
-  public void generate(HolderLookup.Provider registryLookup, Consumer<CompostableDataMap> consumer) {
+  public void generate(HolderLookup.Provider lookup, Consumer<CompostableDataMap> consumer) {
     this.addCompostable(Items.ACACIA_BOAT, 0.25F);
     this.addCompostable(Blocks.ACACIA_LOG.asItem(), 1.0F);
   }
