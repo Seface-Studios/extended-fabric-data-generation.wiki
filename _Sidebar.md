@@ -6,4 +6,6 @@
   * [Adding Forge or NeoForge biome modifier](Adding-Forge-or-NeoForge-biome-modifier)
 
 **Data maps (NeoForge only)**
-  * [Oxidizables and Waxables](Oxidizables-and-Waxables)
+  * [Adding Oxidizables and Waxables](Adding-Oxidizables-and-Waxables)
+  * [Adding Compostables items](Adding-Compostables)
+  * [Adding Furnace Fuels items](Adding-Furnace-Fuels)
