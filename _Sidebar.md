@@ -12,5 +12,7 @@
 
 **Automatically Language Provider (Crowdin)**
   * [Connecting with Crowdin Project](Connecting-with-Crowdin-Project)
+    * [Sensitive Information Exposed](Connecting-with-Crowdin-Project#sensitive-information-exposed-not-recommended)
+    * [Sensitive Information not Exposed](Connecting-with-Crowdin-Project#sensitive-information-not-exposed-with-environment-variables)
   * [Generating source language](Generating-source-language)
   * [Generating other languages](Generating-other-languages)
