@@ -12,3 +12,5 @@
 
 **Automatically Language Provider (Crowdin)**
   * [Connecting with Crowdin Project](Connecting-with-Crowdin-Project)
+  * [Generating source language](Generating-source-language)
+  * [Generating other languages](Generating-other-languages)
