@@ -9,3 +9,6 @@
   * [Adding Oxidizables and Waxables](Adding-Oxidizables-and-Waxables)
   * [Adding Compostables items](Adding-Compostables)
   * [Adding Furnace Fuels items](Adding-Furnace-Fuels)
+
+**Automatically Language Provider (Crowdin)**
+  * [Connecting with Crowdin Project](Connecting-with-Crowdin-Project)
